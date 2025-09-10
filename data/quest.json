@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "category": "Kindness",
+    "prompt": "Leave an uplifting note somewhere public 💌"
+  },
+  {
+    "id": 2,
+    "category": "Curiosity",
+    "prompt": "Google something you’ve always wondered about 🔍"
+  },
+  {
+    "id": 3,
+    "category": "Fun",
+    "prompt": "Try drawing with your non-dominant hand 🎨"
+  },
+  {
+    "id": 4,
+    "category": "Social",
+    "prompt": "Text a friend you haven’t spoken to in months 📱"
+  },
+  {
+    "id": 5,
+    "category": "Self-Discovery",
+    "prompt": "Write down 3 things you’re grateful for 🌸"
+  }
+]
